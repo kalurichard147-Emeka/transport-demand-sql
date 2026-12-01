@@ -1,0 +1,5 @@
+.env
+.Rhistory
+.RData
+__pycache__/
+*.bak
